@@ -10,7 +10,7 @@ load_dotenv()
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 EMBED_MODEL = os.getenv(
     "OPENROUTER_EMBED_MODEL",
-    "nvidia/nemotron-3-embed-1b:free"
+    "baai/bge-m3"
 )
 
 splitter = SentenceSplitter(
